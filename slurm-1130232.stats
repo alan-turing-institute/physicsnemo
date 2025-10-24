@@ -1,0 +1,17 @@
++--------------------------------------------------------------------------+
+| Job on the Baskerville cluster:
+| Starting at Fri Oct 24 16:28:16 2025 for lhns7268(102698)
+| Identity jobid 1130232 jobname nemo_install
+| Running against project vjgo8416-ai-phy-sys and in partition baskerville-a100_40
+| Requested cpu=8,mem=24G,node=1,billing=8,gres/gpu=1 - 01:00:00 walltime
+| Allocated cpu=8,mem=24G,node=1,billing=8,gres/gpu=1
+| Assigned to nodes bask-pg0308u06a
+| Command /bask/projects/v/vjgo8416-ai-phy-sys/physicsnemo/job.sh
+| WorkDir /bask/projects/v/vjgo8416-ai-phy-sys/physicsnemo
++--------------------------------------------------------------------------+
++--------------------------------------------------------------------------+
+| Finished at Fri Oct 24 16:30:27 2025 for lhns7268(102698) on the Baskerville Cluster
+| Required (01:31.706 cputime, 32663348K memory used) - 00:02:11 walltime
+| JobState COMPLETING - Reason None
+| Exitcode 0:0
++--------------------------------------------------------------------------+

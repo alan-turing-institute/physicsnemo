@@ -59,18 +59,18 @@ defaults:
 # Modify or add below parameters that should be passed as argument to the
 # user-defined dataset class.
 dataset:
-    data_path: ./data/hrrr_mini/hrrr_mini_train.nc
+    data_path: /bask/homes/l/lhns7268/vjgo8416-ai-phy-sys/datasets/physics-nemo/modulus_datasets-hrrr_mini_1/hrrr_mini/hrrr_mini_train.nc
     # Path to .nc data file
-    stats_path: ./data/hrrr_mini/stats.json
+    stats_path: /bask/homes/l/lhns7268/vjgo8416-ai-phy-sys/datasets/physics-nemo/modulus_datasets-hrrr_mini_1/hrrr_mini/stats.json
     # Path to json stats file
 
 # Training parameters
 training:
     hp:
-        training_duration: 2000000
+        training_duration: 2000
         # Training duration based on the number of processed samples
     io:
-        print_progress_freq: 10000
+        print_progress_freq: 10
 
 # Parameters for wandb logging
 wandb:
